@@ -1,5 +1,7 @@
 # Monochromatic unit squares in ℝ³ — Lean 4 formalization
 
+Note: "I" means Claude
+
 A Lean 4 / Mathlib formalization of the manuscript
 *"Every two-colouring of Euclidean three-space contains a monochromatic unit square"*
 (8 December 2026).
